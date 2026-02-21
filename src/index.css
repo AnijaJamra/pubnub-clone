@@ -1,0 +1,19 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #ee3f8d;
+  --color-secondary: #1a1a2e;
+  --color-accent: #0f3460;
+}
+
+.btn-primary {
+  @apply bg-primary text-white font-semibold px-6 py-3 rounded-lg transition-all duration-300;
+}
+
+.btn-secondary {
+  @apply bg-secondary text-white font-semibold px-6 py-3 rounded-lg transition-all duration-300;
+}
+
+.btn-outline {
+  @apply border border-primary text-primary hover:bg-primary hover:text-white px-6 py-3 rounded-lg transition-all duration-300;
+}
